@@ -1,2 +1,1 @@
-> 📝 This page is part of the **BookWorm** project documentation.  
-> For full details, visit the [main wiki home](./Home) or explore the [event catalog](https://bookwormdev.netlify.app/) and [architecture docs](https://foxminchan.github.io/BookWorm/).
+**← [Back to Home](./Home)** | **[Event Catalog](https://bookwormdev.netlify.app/)** | **[Architecture Docs](https://foxminchan.github.io/BookWorm/)**
